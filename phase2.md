@@ -34,6 +34,7 @@ All the `GET` method commands must support the `accept` header, defining the for
 * `text/plain`- plain text, similar to what was used in the first phase.
 * `text/html` - Hypertext Markup Language (HTML).
 * `application/json` - [Javascript Object Notation (JSON)](http://json.org/).
+
 An usage example is `GET /courses accept:text/html`
 
 If the `accept` header is absent, then the `text/html` format should be used.
