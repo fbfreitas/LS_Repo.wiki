@@ -57,7 +57,7 @@ For instance the command `GET /programmes accept:text/html skip=6&top=3` returns
 
 The developed application must support the following additional commands.
 
-* POST /courses/{acr}/classes/{sem}/{num}/students` - adds a new student to a class, given the following parameter that can occur multiple times (e.g. `numStu=12345&numStu=54321`).
+* `POST /courses/{acr}/classes/{sem}/{num}/students` - adds a new student to a class, given the following parameter that can occur multiple times (e.g. `numStu=12345&numStu=54321`).
   * `numStu` - student number.
 
 * `GET /courses/{acr}/classes/{sem}/{num}/students` - shows all students of a class.
