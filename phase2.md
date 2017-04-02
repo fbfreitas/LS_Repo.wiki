@@ -79,4 +79,4 @@ This repetition is stopped by the execution of a command with `EXIT` method.
 
 ## Delivery date ##
 
-The phase 2 must be delivered until 30 April (end of week 8), via the creation of a 0.2.0 tag on the GitHub repository.
+The phase 2 must be delivered until 29 April (end of week 8), via the creation of a 0.2.0 tag on the GitHub repository.
