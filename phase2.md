@@ -68,6 +68,8 @@ The developed application must support the following additional commands.
 
 * `PUT /students/{num}` - updates an existent student, given _all_ required parameters.
 
+* `GET /courses/{acr}/classes/{sem}/{num}/students/sorted` - returns a list with all students of the class, ordered by increasing student number.
+
 * `OPTION /` - presents a list of available commands and their characteristics.
 
 * `EXIT /` - ends the application.
