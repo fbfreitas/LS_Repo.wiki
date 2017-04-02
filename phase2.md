@@ -51,7 +51,7 @@ This paging is defined by two parameters (name-value pairs in the `parameters` s
 * `skip` - start position of the subsequence to return.
 
 Both these parameters are optional.
-For instance the command `GET /programmes accept:text/html skip=6&top=3` returns the programmes subsequence starting at the seventh programme and ending on the ninth programme, using the HTML format,
+For instance the command `GET /courses accept:text/html skip=6&top=3` returns the programmes subsequence starting at the seventh programme and ending on the ninth programme, using the HTML format,
 
 ### Additional Commands ###
 
